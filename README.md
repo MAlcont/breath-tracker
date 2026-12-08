@@ -21,7 +21,10 @@ Browser localStorage provides automatic saving. Download session saves an indivi
 
 ## Sharing
 
-Select Share for any session with a completed interval. By default the tracker generates a public result URL containing only the completed interval count and total duration in seconds (for example, https://malcont.github.io/breath-tracker/?cycles=6&duration=259.92). The recipient sees a read-only summary calculated from these values, without loading or importing local history. Anyone can edit URL parameters; results are self-reported, not verified. Choose Project link only for a text-and-project-link fallback. X receives the editable caption and link; LinkedIn and Facebook open standard URL-sharing dialogs and may require manually pasting the caption. Instagram requires manual posting. Download the optional PNG to attach yourself. Social crawlers may show generic project metadata, not a session-specific preview. No automatic publication is performed.
+Select Share for any session with a completed interval. The app produces one post containing the complete breathing log followed by its session-specific result URL, for example https://malcont.github.io/breath-tracker/?session=6_259.92. Older links using cycles and duration parameters still work. The recipient sees a read-only summary derived from the completed interval count and total duration; no raw timestamps, session ID or local history are included. Results are self-reported and URL parameters are editable.
+
+X and LinkedIn receive the complete text and URL as a single caption. LinkedIn prefilling is unofficial and may be unreliable. Facebook opens a URL-sharing dialog and requires manually pasting the caption; Instagram requires manual posting. The same full text is available for manual selection and copying without clipboard permissions. No image, project-link-only mode, or automatic publishing is offered. Social previews may be generic.
+
 
 ## Privacy
 
