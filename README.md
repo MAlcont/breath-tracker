@@ -21,7 +21,7 @@ Browser localStorage provides automatic saving. Download session saves an indivi
 
 ## Sharing
 
-Select Share for any session with a completed interval. Download the PNG result card, select and manually copy the editable caption, open the social platform and attach the image yourself. X supports prefilled text; LinkedIn text prefilling is unofficial and may not work. Facebook and Instagram require manual posting. No automatic publication or session-specific public URLs are implemented.
+Select Share for any session with a completed interval. By default the tracker generates a public result URL containing only the completed interval count and total duration in seconds (for example, https://malcont.github.io/breath-tracker/?cycles=6&duration=259.92). The recipient sees a read-only summary calculated from these values, without loading or importing local history. Anyone can edit URL parameters; results are self-reported, not verified. Choose Project link only for a text-and-project-link fallback. X receives the editable caption and link; LinkedIn and Facebook open standard URL-sharing dialogs and may require manually pasting the caption. Instagram requires manual posting. Download the optional PNG to attach yourself. Social crawlers may show generic project metadata, not a session-specific preview. No automatic publication is performed.
 
 ## Privacy
 
@@ -33,4 +33,4 @@ No build step, dependencies or API keys. Open index.html locally, or enable GitH
 
 ## Project status
 
-Single-file implementation. Session archive and sharing features are available; PWA installation, cross-device synchronization and public session preview pages are not implemented.
+Single-file implementation. Session archive and sharing features are available; Public query-parameter session summaries are available. PWA installation, cross-device synchronization and session-specific social crawler preview images are not implemented.
