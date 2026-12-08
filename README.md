@@ -1,0 +1,36 @@
+# Breath Tracker
+
+A privacy-first, passive breathing logger. Record the timing of your own breathing without a prescribed rhythm, external sensors, or a backend.
+
+**Web app:** https://malcont.github.io/breath-tracker/ (requires GitHub Pages to be enabled).
+
+## Usage
+
+- Press **Space** or **I**, or tap **Inhale starts**, at each inhale onset.
+- Optionally press **E** or tap **Exhale starts** at exhale onset.
+- Stop & save to finish; undo an accidental marker if needed.
+- View, download or share current and historical sessions.
+
+## Measurement methodology
+
+Raw observations are manually labelled input events, monotonic elapsed milliseconds and UTC wall-clock timestamps. Successive inhale markers define an interval. Estimated BPM = 60 × completed intervals / total completed interval duration in seconds. No estimate is available before two inhale markers. Phase intervals are calculated only when exactly one exhale marker occurs between successive inhales. Holds cannot be distinguished from phase intervals. Missed or extra taps affect estimates. Unfinished intervals are excluded. This is not a medical device or an airflow sensor; lower BPM is not necessarily better.
+
+## Local archive and migration
+
+Browser localStorage provides automatic saving. Download session saves an individual timestamped JSON file. Upload sessions accepts multiple JSON files; Import folder accepts a local directory in compatible browsers. Backup all JSON exports the entire collection. Imports validate raw events and detect duplicate session IDs; conflicting records are not silently overwritten. Statistics are recalculated from raw timestamps. Keep your archive in a local folder and back it up regularly. Browser storage is origin-specific and is not synchronized between devices. To migrate from the offline HTML version, export its JSON backup and import it into the hosted version.
+
+## Sharing
+
+Select Share for any session with a completed interval. Download the PNG result card, select and manually copy the editable caption, open the social platform and attach the image yourself. X supports prefilled text; LinkedIn text prefilling is unofficial and may not work. Facebook and Instagram require manual posting. No automatic publication or session-specific public URLs are implemented.
+
+## Privacy
+
+The static application does not send session data to GitHub or a remote database. Imports are processed in the browser. Sharing explicitly opens third-party sites; their own privacy policies apply. Do not commit personal session JSON files to this public repository.
+
+## Deployment
+
+No build step, dependencies or API keys. Open index.html locally, or enable GitHub Pages in Settings → Pages → Deploy from a branch → main → / (root). The website is served over HTTPS. Offline availability of the hosted website is not guaranteed; the downloaded HTML runs offline.
+
+## Project status
+
+Single-file implementation. Session archive and sharing features are available; PWA installation, cross-device synchronization and public session preview pages are not implemented.
